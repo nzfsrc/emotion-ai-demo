@@ -1,5 +1,6 @@
 
 env/
+
 venv/
 
 build/
@@ -17,4 +18,16 @@ logs/
 
 uploads/
 
+.streamlit/
+
+env/
+venv/
+__pycache__/
+*.pyc
+uploads/
+dist/
+build/
+*.spec
+*.exe
+.DS_Store
 .streamlit/
