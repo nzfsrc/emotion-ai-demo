@@ -1,0 +1,9 @@
+deepface==0.0.93
+tf-keras
+tensorflow==2.13.0
+opencv-python
+pandas
+streamlit
+PyQt5
+numpy
+matplotlib
